@@ -23,6 +23,9 @@ As a Security Tooling Engineer, I needed a lightweight, open-source alternative 
 - **Goroutine worker pools** for concurrent path scanning (10x faster than sequential)
 - **Zero external dependencies** (standard library only)
 
+## Usage 
+go run ./cmd/websentinel/ -target website
+
 ## Installation
 
 ### Pre-built binaries
